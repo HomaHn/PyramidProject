@@ -1,0 +1,26 @@
+// a project definition to import
+
+// Changes made to fix build issues the Gradle config:
+//
+// 1. Replaced 'jcenter()' with 'mavenCentral()' because JCenter has been deprecated
+//    and no longer reliably hosts updated dependencies.
+//
+// 2. Simplified dependency declarations:
+//    - Used Gradle's shorthand notation (e.g. 'junit:junit:4.13.2')
+//    - Removed duplicate 'hamcrest-core' since it is already included in 'hamcrest:2.2'.
+
+apply plugin: 'java'
+apply plugin: 'application'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.hamcrest:hamcrest:2.2'
+}
+
+application {
+    mainClassName = 'com.ncr.test.pyramid.OurProgram'
+}

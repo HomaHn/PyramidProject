@@ -5,8 +5,3 @@ build/
 
 # IntelliJ
 .idea/
-*.iml
-out/
-
-# Logs
-*.log
